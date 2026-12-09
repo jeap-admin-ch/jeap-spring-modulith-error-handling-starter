@@ -12,6 +12,7 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   ordered by issuer/subject relationship before validation
 - Message signing: an entry of a subscriber certificate chain can contain several certificates, e.g. a PEM bundle of
   the intermediate and the root certificate
+- update jeap-messaging-outbox from 18.45.0 to 18.46.0
 
 ## [1.50.0] - 2026-12-08
 
