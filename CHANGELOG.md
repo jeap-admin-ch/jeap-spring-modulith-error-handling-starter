@@ -9,6 +9,7 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 ### Changed
 - update jeap-messaging from 19.55.0 to 19.55.1
 - Fixed flaky encryption integration tests in `jeap-messaging-confluent-schema-registry`: poll until records arrive instead of a single short poll
+- update jeap-messaging-outbox from 19.4.0 to 19.4.1
 
 ## [1.62.0] - 2026-12-18
 
