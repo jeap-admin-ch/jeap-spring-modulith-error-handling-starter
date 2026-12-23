@@ -13,6 +13,7 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - update jeap-spring-boot-roles-anywhere-starter from 3.88.0 to 3.89.0
 - update jeap-crypto from 11.52.0 to 11.53.1
 - No changes. Republished to fix a missing artifact in the previous release.
+- update jeap-messaging-outbox from 19.6.0 to 19.7.0
 
 ## [1.64.0] - 2026-12-21
 
